@@ -1,0 +1,20 @@
+date = 2007;
+age = 19;
+name = 'Manipu';
+work = 'Underground musician'
+
+console.log (date);
+console.log (age);
+console.log (name);
+console.log (work);
+
+const booleanValue = false;
+const numberValue = 20.20;
+const stringValue = "30";
+
+const stringValuer = booleanValue.toString();
+console.log(stringValuer);
+const number1 = Math.floor(numberValue);
+console.log(number1);
+const valuteer = Number(stringValue);
+console.log(valuteer);
